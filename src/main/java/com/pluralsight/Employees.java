@@ -47,6 +47,7 @@ public class Employees {
     }
     public double getGrossPay(double payRate, double hoursWorked, String name, double grossPay){
         return grossPay = payRate * hoursWorked;
+
     }
 
 
