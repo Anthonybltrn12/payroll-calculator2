@@ -32,7 +32,7 @@ public class PayrollCalculator {
                 Employees theEmployee = new Employees(Integer.parseInt(employeeArray[0]), employeeArray[1], Double.parseDouble(employeeArray[2]),Double.parseDouble(employeeArray[3]));
 
                 System.out.printf("%s with the id of %s makes %.2f \n", theEmployee.getName(), theEmployee.getEmployeeId(), theEmployee.getGrossPay());
-                text = String.format(("%s with the id of %s makes %.2f \n"), theEmployee.getName(), theEmployee.getEmployeeId(), theEmployee.getGrossPay());
+                text = String.format(("%s | %s | %.2f \n"), theEmployee.getName(), theEmployee.getEmployeeId(), theEmployee.getGrossPay());
                 buffWriter.write(text);
 
 
