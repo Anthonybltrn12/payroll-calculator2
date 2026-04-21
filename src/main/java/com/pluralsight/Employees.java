@@ -45,8 +45,8 @@ public class Employees {
     public void setPayRate(double payRate) {
         this.payRate = payRate;
     }
-    public double getGrossPay(double payRate, double hoursWorked, String name, double grossPay){
-        return grossPay = payRate * hoursWorked;
+    public double getGrossPay(){
+        return this.payRate * this.hoursWorked;
 
     }
 
